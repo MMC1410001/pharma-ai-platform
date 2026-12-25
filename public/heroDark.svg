@@ -1,0 +1,36 @@
+<svg width="2000" height="1400" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .shadow_right {
+      -webkit-filter: drop-shadow(-5px -5px 15px #020618);
+      filter: drop-shadow(-5px -5px 15px #020618);
+    }
+    .shadow_left {
+      -webkit-filter: drop-shadow(5px 5px 15px #020618);
+      filter: drop-shadow(5px 5px 15px #020618);
+    }
+  </style>
+  <defs>
+    <linearGradient id="gradient__0" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#020618" offset="0%" />
+      <stop stop-color="#1d293d" offset="16.7%" />
+      <stop stop-color="#020618" offset="33.3%" />
+      <stop stop-color="#020618" offset="50%" />
+      <stop stop-color="#020618" offset="66.7%" />
+      <stop stop-color="#1d293d" offset="83.3%" />
+      <stop stop-color="#020618" offset="100%" />
+    </linearGradient>
+  </defs>
+
+  <rect width="2000" height="1400" fill="#020618" />
+  
+  <rect x="888.889" y="311.111" width="222.222" height="777.778" fill="url(#gradient__0)" />
+  <rect class="shadow_left" x="1111.111" y="233.333" width="222.222" height="933.333" fill="url(#gradient__0)" />
+  <rect class="shadow_left" x="1333.333" y="155.556" width="222.222" height="1088.889" fill="url(#gradient__0)" />
+  <rect class="shadow_left" x="1555.556" y="77.778" width="222.222" height="1244.444" fill="url(#gradient__0)" />
+  <rect class="shadow_left" x="1777.778" y="0" width="222.222" height="1400" fill="url(#gradient__0)" />
+  
+  <rect class="shadow_right" x="666.667" y="233.333" width="222.222" height="933.333" fill="url(#gradient__0)" />
+  <rect class="shadow_right" x="444.444" y="155.556" width="222.222" height="1088.889" fill="url(#gradient__0)" />
+  <rect class="shadow_right" x="222.222" y="77.778" width="222.222" height="1244.444" fill="url(#gradient__0)" />
+  <rect class="shadow_right" x="0" y="0" width="222.222" height="1400" fill="url(#gradient__0)" />
+</svg>

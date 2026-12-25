@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  app-dev:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: acmeai-development
+    ports:
+      - "2999:3000"
+    env_file:
+      - docker.env
+    environment:
+      - NODE_ENV=development
+      - NEXT_PUBLIC_BASE_URL=https://api.example.com
+      - BASE_URL=https://api.example.com
+      - NEXT_PUBLIC_FRONTEND=https://api.example.com
+      - NEXTAUTH_SECRET=https://api.example.com
+      - DATABASE_URL=postgresql://root:secret@203.0.113.10:5432/postgres-dev
